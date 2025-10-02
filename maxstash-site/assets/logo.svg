@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <linearGradient id="y" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffd76a"/>
+      <stop offset="1" stop-color="#ffb400"/>
+    </linearGradient>
+  </defs>
+  <circle cx="80" cy="80" r="76" fill="#0b1b78" stroke="#fff" stroke-width="4"/>
+  <!-- stylized wheat -->
+  <g transform="translate(80,80)">
+    <g id="wheat" transform="rotate(-25)">
+      <ellipse cx="0" cy="-22" rx="8" ry="14" fill="url(#y)"/>
+      <ellipse cx="12" cy="-8" rx="8" ry="14" fill="url(#y)"/>
+      <ellipse cx="-12" cy="-8" rx="8" ry="14" fill="url(#y)"/>
+      <ellipse cx="0" cy="6" rx="8" ry="14" fill="url(#y)"/>
+      <rect x="-3" y="-30" width="6" height="60" rx="3" fill="#ffb400"/>
+    </g>
+  </g>
+  <text x="80" y="140" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="26" fill="#fff" font-weight="800">MaxTash</text>
+</svg>
